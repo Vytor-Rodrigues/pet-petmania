@@ -23,31 +23,31 @@ const AREAS = { clinica: 'Clínica', especialidades: 'Especialidades', cirurgia:
 const SERVICOS = [
   { id: 'consulta', nome: 'Consultas', area: 'clinica', destaque: true,
     desc: 'Avaliação clínica completa de cães e gatos, com tudo explicado para o tutor.',
-    img: 'photo-1770836037793-95bdbf190f71', alt: 'Veterinário examinando um cachorro dachshund' },
+    img: 'https://images.pexels.com/photos/6235650/pexels-photo-6235650.jpeg', alt: 'Veterinária examinando um lulu da pomerânia' },
   { id: 'vacinas', nome: 'Vacinas', area: 'clinica', destaque: true,
     desc: 'Vacinas para cães e gatos, com a carteirinha sempre em dia.',
-    img: 'photo-1770836037275-38b44e4b101f', alt: 'Veterinária aplicando vacina em um cachorro pequeno' },
+    img: 'https://images.pexels.com/photos/6816857/pexels-photo-6816857.jpeg', alt: 'Aplicação de vacina em um pet' },
   { id: 'especialidades', nome: 'Especialidades', area: 'especialidades', destaque: true,
     desc: 'Diversas especialidades para cuidar da saúde do seu pet em cada fase da vida.',
-    img: 'photo-1654895716780-b4664497420d', alt: 'Pessoa segurando um cachorro no colo' },
+    img: 'https://images.pexels.com/photos/6816859/pexels-photo-6816859.jpeg', alt: 'Veterinária ouvindo o peito de um gato branco' },
   { id: 'exames', nome: 'Exames', area: 'cirurgia',
     desc: 'Exames para um diagnóstico preciso e um tratamento certeiro.',
-    img: 'photo-1700665537604-412e89a285c3', alt: 'Dois veterinários examinando um cachorro' },
+    img: 'https://images.pexels.com/photos/7468979/pexels-photo-7468979.jpeg', alt: 'Veterinário examinando a boca de um cachorro' },
   { id: 'cirurgias', nome: 'Cirurgias', area: 'cirurgia',
     desc: 'Procedimentos cirúrgicos com acompanhamento da equipe do pré ao pós-operatório.',
-    img: 'photo-1551076805-e1869033e561', alt: 'Sala de cirurgia com mesa e foco de luz' },
+    img: 'https://images.pexels.com/photos/6394127/pexels-photo-6394127.jpeg', alt: 'Equipe veterinária em procedimento cirúrgico' },
   { id: 'vermifugacao', nome: 'Vermifugação', area: 'clinica',
     desc: 'Controle de vermes com o protocolo certo para cada pet.',
-    img: 'photo-1637069810813-3aea5273dc7e', alt: 'Gato laranja e branco deitado' },
+    img: 'https://images.pexels.com/photos/6816851/pexels-photo-6816851.jpeg', alt: 'Aplicação de medicamento em um pet' },
   { id: 'antipulgas', nome: 'Antipulgas', area: 'clinica',
     desc: 'Proteção contra pulgas e carrapatos o ano todo.',
-    img: 'photo-1588943211346-0908a1fb0b01', alt: 'Cachorro de pelo dourado deitado na grama, sorrindo' },
+    img: 'https://images.pexels.com/photos/7468981/pexels-photo-7468981.jpeg', alt: 'Veterinária examinando a cabeça e o pescoço de um cachorro' },
   { id: 'banho-tosa', nome: 'Banho e tosa', area: 'estetica',
     desc: 'Banho caprichado e tosa para cães e gatos saírem limpinhos e cheirosos.',
-    img: 'photo-1647002380358-fc70ed2f04e0', alt: 'Cachorro sentado numa banheira ao lado de uma toalha azul' },
+    img: 'https://images.pexels.com/photos/6131151/pexels-photo-6131151.jpeg', alt: 'Cachorro tomando banho numa banheira de estética' },
   { id: 'avaliacao', nome: 'Avaliação clínica', area: 'especialidades',
     desc: 'Check-up preventivo para acompanhar a saúde do seu pet de perto.',
-    img: 'photo-1611173622933-91942d394b04', alt: 'Lulu da pomerânia enrolado numa toalha rosa' },
+    img: 'https://images.pexels.com/photos/7470633/pexels-photo-7470633.jpeg', alt: 'Veterinária examinando um cachorro com estetoscópio' },
 ];
 
 const temWhats = Boolean(LOJA.whatsapp);
@@ -58,7 +58,7 @@ const alvoLink = temWhats ? ' target="_blank" rel="noopener"' : '';
 const acaoAgendar = temWhats ? 'Agendar no WhatsApp' : LOJA.telefone ? 'Ligar e agendar' : 'Agendar na clínica';
 
 /* ---------- Cards ---------- */
-const urlFoto = (s, w) => `https://images.unsplash.com/${s.img}?w=${w}&q=80&auto=format&fit=crop`;
+const urlFoto = (s, w) => `${s.img}?auto=compress&cs=tinysrgb&w=${w}`;
 const msgServico = (s) => `Olá! Gostaria de agendar ${s.nome.toLowerCase()} na Petmania.`;
 
 function cardDestaque(s) {
